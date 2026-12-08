@@ -4,4 +4,5 @@ i.forEach(function(value, index, array) {
     if(value > 2) {
         console.log(`${value} > 2`)
     }
+    console.log(index);
 });
